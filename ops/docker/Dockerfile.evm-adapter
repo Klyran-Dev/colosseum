@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 ghcr.io/foundry-rs/foundry:v1.8.1@sha256:3a16888f6fe5abee49b0a3e8210255c5d89445b5c08fbcef443dd4e3703146aa
+FROM --platform=linux/amd64 ghcr.io/foundry-rs/foundry:v1.10.1@sha256:477ed6a2574fcec250633915433201994a92dc7476697cda02adf684d9b42092
 
 WORKDIR /workspace
 COPY --chown=foundry:foundry evm-adapter ./evm-adapter
