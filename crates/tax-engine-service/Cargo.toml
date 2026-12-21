@@ -25,5 +25,5 @@ tracing.workspace = true
 x509-parser.workspace = true
 
 [dev-dependencies]
-rcgen = "=0.14.10"
+rcgen = "=0.14.12"
 tower.workspace = true
